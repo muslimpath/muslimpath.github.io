@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | MuslimPath</title>
+  <meta name="description" content="Privacy policy for MuslimPath, an Islamic companion app for Android. Explains what information the app collects, how it is used, and the choices you have.">
+  <link rel="canonical" href="https://muslimpath.github.io/privacy-policy.html">
+  <meta name="theme-color" content="#10221D">
+  <meta property="og:title" content="Privacy Policy | MuslimPath">
+  <meta property="og:description" content="How MuslimPath collects, uses, and protects your information.">
+  <meta property="og:url" content="https://muslimpath.github.io/privacy-policy.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;family=Amiri&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="MuslimPath home">
+        <img src="assets/icon.png" alt="MuslimPath icon" width="32" height="32">
+        <span>MuslimPath</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="./index.html#features">Features</a>
+        <a href="./index.html#screenshots">Screenshots</a>
+        <a href="./index.html#technology">Technology</a>
+        <a href="./index.html#download">Download</a>
+      </nav>
+      <a class="btn btn-primary btn-sm header-cta" href="https://play.google.com/store/apps/details?id=com.muslimpath.team">Get the app</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="privacy">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: July 11, 2026</p>
+
+      <section>
+        <h2>Welcome</h2>
+        <p>Welcome to MuslimPath - a Muslim lifestyle app for Android and iOS!</p>
+        <p>This app is developed by the MuslimPath team. As Muslims and developers ourselves, we take your privacy very seriously and believe in transparency.</p>
+      </section>
+
+      <section>
+        <h2>Data Collected by the App</h2>
+        <p>We have not programmed this app to collect any <strong>personally identifiable information</strong> (such as your name, email, phone number, or social media accounts). There is no user account or sign-in functionality in the app. All data created by you is stored <strong>locally on your device only</strong> and can be erased by clearing the app's data or uninstalling it.</p>
+
+        <h3>Data Stored Locally on Your Device</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>What We Store</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Location</strong></td>
+              <td>GPS coordinates (latitude, longitude), city, province, country, and timestamp</td>
+              <td>Compute prayer times locally and display Qibla direction. GPS coordinates are stored locally for prayer time calculation.</td>
+            </tr>
+            <tr>
+              <td><strong>Quran Reading Progress</strong></td>
+              <td>Last-read surah ID, name, ayat number, and date</td>
+              <td>Display your "Last Read" progress on the Home screen.</td>
+            </tr>
+            <tr>
+              <td><strong>Bookmarks</strong></td>
+              <td>Quran verse details (Arabic text, translation, surah/ayat reference), user-created category names and colors, and timestamp</td>
+              <td>Manage your bookmarked verses and create custom categories. Stored in a local SQLite database.</td>
+            </tr>
+            <tr>
+              <td><strong>Prayer Alarms</strong></td>
+              <td>On/off toggle state for each of the 5 daily prayers (Fajr, Dhuhr, Asr, Maghrib, Isha)</td>
+              <td>Schedule prayer-time notification alarms.</td>
+            </tr>
+            <tr>
+              <td><strong>Qibla</strong></td>
+              <td>Last calculated Qibla bearing, distance to Kaaba, and haptic feedback preference</td>
+              <td>Display Qibla direction and your distance to Mecca.</td>
+            </tr>
+            <tr>
+              <td><strong>App Preferences</strong></td>
+              <td>Language choice (English/Indonesian), color theme, prayer calculation method, Islamic school of thought (madhab), push notification toggle, and ad display preference</td>
+              <td>Customize your app experience.</td>
+            </tr>
+            <tr>
+              <td><strong>Audio Caching (iOS only)</strong></td>
+              <td>Downloaded Quran recitation audio files</td>
+              <td>Cached in the app's Caches directory for offline playback.</td>
+            </tr>
+            <tr>
+              <td><strong>Crash Reporting Consent</strong></td>
+              <td>Your opt-in/out preference for crash reporting</td>
+              <td>Respect your privacy choice regarding crash data sharing.</td>
+            </tr>
+            <tr>
+              <td><strong>Ad Consent</strong></td>
+              <td>Your preference to show/hide advertisements</td>
+              <td>Honor your choice on ads display.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>External Services &amp; Data Transmission</h2>
+        <p>The app communicates with the following third-party services. We list exactly what data is sent to each:</p>
+
+        <h3>1. ummahapi.com</h3>
+        <ul>
+          <li><strong>Purpose:</strong> Fetch Quran surah listings, surah details with translations, Hijri calendar dates, and Quran text search.</li>
+          <li><strong>Data Sent:</strong>
+            <ul>
+              <li>Language preference (English or Indonesian translation selection).</li>
+              <li>Your search query text when using the Quran search feature.</li>
+              <li>Optional date parameter for Hijri date conversion.</li>
+            </ul>
+          </li>
+          <li><strong>Auth:</strong> Uses an API key for rate-limiting purposes only.</li>
+          <li><strong>Base URL:</strong> <a href="https://ummahapi.com">https://ummahapi.com</a></li>
+        </ul>
+
+        <h3>2. everyayah.com</h3>
+        <ul>
+          <li><strong>Purpose:</strong> Download Quran recitation audio files for playback.</li>
+          <li><strong>Data Sent:</strong> Standard HTTP requests for MP3 files identified by surah and verse number (e.g., <code>001001.mp3</code>). No personal data is transmitted.</li>
+          <li><strong>Base URL:</strong> <a href="https://everyayah.com/data/Ghamadi_40kbps/">https://everyayah.com/data/Ghamadi_40kbps/</a></li>
+        </ul>
+
+        <h3>3. Firebase Crashlytics (Google)</h3>
+        <ul>
+          <li><strong>Purpose:</strong> Collect crash reports to help us identify and fix bugs.</li>
+          <li><strong>Opt-in only:</strong> Crash reporting is enabled by default on first launch with a consent dialog asking for your permission. You can disable it at any time from the About screen. If you opt out, no crash data is sent. If you have not made a choice yet, the app assumes consent and a post-crash snackbar will prompt you to decide.</li>
+          <li><strong>Data Collected (when opted in):</strong> Exception class name, error message, and stack trace from app crashes. We do NOT attach custom user identifiers or log custom keys to crash reports.</li>
+          <li><strong>When reports are sent:</strong> When a network API call fails or when an unhandled error occurs in the app's internal processing.</li>
+        </ul>
+
+        <h3>4. Google AdMob</h3>
+        <ul>
+          <li><strong>Purpose:</strong> Display native advertisements to support the app's development and operational costs.</li>
+          <li><strong>Data Collected:</strong> Google AdMob may collect standard advertising data including your device's Advertising ID, IP address, approximate location, and app interaction data in accordance with <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+          <li><strong>Consent:</strong> A Google User Messaging Platform (UMP) consent dialog is shown on first launch for users in applicable regions. You may also disable ads entirely from the Settings screen.</li>
+        </ul>
+
+        <h3>5. saweria.co (Donation)</h3>
+        <ul>
+          <li><strong>Purpose:</strong> A link to our donation page, opened in your external browser.</li>
+          <li><strong>Data Collected:</strong> None by the app itself. Any data collected is governed by saweria.co's own privacy policy.</li>
+          <li><strong>Base URL:</strong> <a href="https://saweria.co/muslimpath">https://saweria.co/muslimpath</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Location Data</h2>
+        <h3>How We Use Location</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Use Case</th>
+              <th>How It Works</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Prayer Time Calculation</strong></td>
+              <td>Prayer times are computed <strong>locally on your device</strong> using the adhan2 library with your GPS coordinates and your chosen calculation method and madhab settings. <strong>No data is sent to any external server for prayer time calculation.</strong> Only the Hijri date is fetched from ummahapi.com.</td>
+            </tr>
+            <tr>
+              <td><strong>Qibla Direction</strong></td>
+              <td>Calculated <strong>locally</strong> using your GPS position and device compass/magnetometer sensor.</td>
+            </tr>
+            <tr>
+              <td><strong>Location Polling</strong></td>
+              <td>While the app is in the foreground with the Home or Prayer screen active, GPS is refreshed every <strong>15 minutes</strong> to keep prayer times accurate. This stops when you leave those screens or close the app.</td>
+            </tr>
+            <tr>
+              <td><strong>Storage</strong></td>
+              <td>Coordinates are cached locally on your device and overwritten on each refresh.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Explanation of Permissions Requested</h2>
+        <p>The following permissions are requested by the app. Each is explained below:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Why It Is Required</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>android.permission.ACCESS_FINE_LOCATION</code></td>
+              <td><strong>Optional.</strong> Required to get your precise GPS coordinates for accurate prayer time calculation and Qibla direction. Without this permission, prayer times and Qibla direction cannot be calculated - you will see an error prompting you to grant location access in your device settings.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.ACCESS_COARSE_LOCATION</code></td>
+              <td><strong>Optional.</strong> Approximate location alternative - requested alongside fine location to provide flexibility.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.SCHEDULE_EXACT_ALARM</code></td>
+              <td>Required to schedule prayer-time alarms at exact times (e.g., Fajr at 4:52 AM). Without it, alarms could be delayed significantly by Android's battery optimization.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+              <td><strong>Optional.</strong> Required to show prayer-time notifications and alarm dismissal screens. We recommend granting this so you don't miss prayer reminders.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.RECEIVE_BOOT_COMPLETED</code></td>
+              <td>Required to reschedule all your prayer alarms after your device restarts (since Android clears all alarms on reboot).</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.VIBRATE</code></td>
+              <td>Used for haptic feedback in the Qibla compass and prayer notifications. Automatically granted by the system.</td>
+            </tr>
+            <tr>
+              <td><code>android.permission.REMOTE_NOTIFICATION</code></td>
+              <td><strong>Optional.</strong> Requested at runtime for push notification capability.</td>
+            </tr>
+            <tr>
+              <td><code>com.google.android.gms.permission.AD_ID</code></td>
+              <td>Required by Google AdMob to serve advertisements. Automatically granted by Google Play Services.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>No Analytics or Tracking</h2>
+        <ul>
+          <li>The app does <strong>not</strong> include any analytics, tracking, or user profiling SDKs (no Google Analytics, Facebook SDK, Mixpanel, or similar).</li>
+          <li>Debug logging via the Napier library is <strong>disabled in release builds</strong> and only active during development.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Android Backup</h2>
+        <p>The app allows Android's auto-backup feature (<code>allowBackup="true"</code>). This means your local preferences (location cache, reading progress, bookmarks, settings) may be included in your device backups (e.g., Google Drive backup). To prevent this, you can disable backup for this app in your device settings.</p>
+      </section>
+
+      <section>
+        <h2>Children's Privacy</h2>
+        <p>This app does not knowingly collect any personally identifiable information from children under the age of 13. All data is stored locally on device, and no user accounts exist.</p>
+      </section>
+
+      <section>
+        <h2>Changes to This Privacy Policy</h2>
+        <p>We may update this privacy policy from time to time. Any changes will be reflected in the app's repository and updated documentation. We encourage you to review this policy periodically.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>If you find a security vulnerability, have questions about how the app protects your privacy, or wish to discuss anything related to this policy, please reach out to us via:</p>
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:team.muslimpath@gmail.com">team.muslimpath@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <p class="updated"><em>Last updated: July 2026</em></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="./index.html" aria-label="MuslimPath home">
+          <img src="assets/icon.png" alt="MuslimPath icon" width="32" height="32">
+          <span>MuslimPath</span>
+        </a>
+        <p>A calm, focused companion for Quran reading, prayer times, and Qibla direction.</p>
+        <p class="footnote">Android / iOS</p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="./index.html#features">Features</a></li>
+          <li><a href="./index.html#screenshots">Screenshots</a></li>
+          <li><a href="./index.html#technology">Technology</a></li>
+          <li><a href="./index.html#download">Download</a></li>
+          <li><a href="./privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:team.muslimpath@gmail.com">team.muslimpath@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 MuslimPath</p>
+        <p>Built with Kotlin Multiplatform</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
